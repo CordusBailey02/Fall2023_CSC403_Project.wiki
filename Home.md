@@ -1,11 +1,17 @@
 Welcome to the Fall2023_CSC403_Project wiki!
 
 # Table of Contents
-1. [Topic Title](#Topic-Title)
-2. [Topic subtitle](#Topic-subtitle-1)
-3. [Topic subsubtitle](#Topic-subtitle-2)
-4. [Topic subsubsubsubtitle](#Topic-subtitle-3)
-# Topic Title
-## Topic Subtitle 1
-### Topic Subtitle 2
-#### Topic Subtitle 3
+1. [New Features Added](#Topic-Title)
+   - [Topic subtitle](#Topic-subtitle-1)
+
+
+
+# New Features
+## Added Features By Cordus
+
+## Added Features By Casey
+
+## Added Features By Alex
+
+## Added Features By Bre'Nae
+
