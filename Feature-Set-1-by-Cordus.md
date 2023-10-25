@@ -24,3 +24,8 @@
 
 ### A 'Flee' button was added
 - This button allows the player to leave combat with an enemy
+
+### A 'handleClosingForm' function has been added
+- This function prevents the 'X' button from closing the window
+- This function also uses a variable called 'canClose' which lets the form close for fleeing, dying, or killing
+- Otherwise the window form can't be close
