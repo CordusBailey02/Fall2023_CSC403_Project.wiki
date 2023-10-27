@@ -49,5 +49,17 @@
 - Added the Img field to that the player object can have a window
 
 ## Added Potion.cs
+### Fields Added:
+- The 'Name' field was added for the name of the potion
+- The 'HealingPower' field was added for the healing capabilities of the potion
+- The 'Description' field was added to provide a description of the potion
+### Functions Added:
+- The 'Potion(string name, int healingPower, string description)' function was added to set the field values of the potion when it is created.
 
 ## Added Weapon.cs
+### Fields Added:
+- The 'Name' field was added for the name of the weapon
+- The 'DamagePower' field was added for the damage capabilities of the weapon
+- The 'Description' field was added to provide a description of the weapon
+### Functions Added:
+- The 'Weapon(string name, int damagePower, string description)' function was added to set the field values of the weapon when it is created.
