@@ -30,11 +30,11 @@
 ### Feature Set 2 <a name="cordusFS2"></a>
 - As a user, I have a backpack/inventory to store my different items(weapons, potions, etc.)
     - Create a window form to view the inventory
-- Add a button/icon to map to open inventory
-- Create a section for the weapons, potions, etc. in the inventory
-- Create an object for the potions and weapons
-- Create a function to display the players stats(pic, health, damage, etc.) in the inventory
-- Remove one instance of the used potion from the player after its used in the battle form or inventory
+    - Add a button/icon to map to open inventory
+    - Create a section for the weapons, potions, etc. in the inventory
+    - Create an object for the potions and weapons
+    - Create a function to display the players stats(pic, health, damage, etc.) in the inventory
+    - Remove one instance of the used potion from the player after its used in the battle form or inventory
 
 ## Casey - Feature Sets
 ### Feature Set 1 <a name="caseyFS1"></a>
