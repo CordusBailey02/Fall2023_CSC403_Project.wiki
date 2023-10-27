@@ -20,7 +20,21 @@
 # Sprint 1 - Feature Sets
 ## Cordus - Feature Sets
 ### Feature Set 1 <a name="cordusFS1"></a>
+- 'As a user, I can decide between fleeing, dodging, use item, and normal & strong attacks'
+    - Re-skin 'Attack' button as 'Light' attack
+    - Create new buttons for different attack options
+    - Create a method to close the battle form once the user selects flee
+    - Use a random value between 0 to 10 and if its greater than 7, negate the damage & give damage buff for one turn
+    - Create a variable with a random number to decide if the strong attack is successful
+    - Apply a multiply value to the damage done to the enemy when strong attack is successful
 ### Feature Set 2 <a name="cordusFS2"></a>
+- As a user, I have a backpack/inventory to store my different items(weapons, potions, etc.)
+    - Create a window form to view the inventory
+    - Add a button/icon to map to open inventory
+    - Create a section for the weapons, potions, etc. in the inventory
+    - Create an object for the potions and weapons
+    - Create a function to display the players stats(pic, health, damage, etc.) in the inventory
+    - Remove one instance of the used potion from the player after its used in the battle form or inventory
 
 ## Casey - Feature Sets
 ### Feature Set 1 <a name="caseyFS1"></a>
