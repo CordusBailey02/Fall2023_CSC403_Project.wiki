@@ -1,6 +1,7 @@
 # Table of Contents
-1. [Sprint 1](#Sprint-1---Feature-Sets)
-2. [Topic subtitle](#Topic-subtitle-1)
+- [Sprint 1](#Sprint-1---Feature-Sets)
+    - [Cordus - Features](#Cordus---Feature-Sets)
+        - [Feature Set 1](#Feature-Set-1)
 3. [Topic subsubtitle](#Topic-subtitle-2)
 4. [Topic subsubsubsubtitle](#Topic-subtitle-3)
 
