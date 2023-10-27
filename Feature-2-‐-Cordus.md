@@ -19,7 +19,7 @@
 - The 'closeInv(object sender, EventArgs e)' function is used by the 'Close Invetory' button to close the inventory; also handles if the player presses the 'X' on the form.
 - There is a button to use each potion in the inventory; there is a function that corresponds to each button that handles removing the potion using the 'removePotion' function.
 
-
+<br/><br/>
 
 
 ## Changes to FrmBattle:
@@ -34,7 +34,7 @@
 ### Functions Added:
 - The 'btnUsePotion_Click(object object, EventArgs e)' was added to handle when the player clicks the 'Use Potion' button; uses a potion: i.e. heals player, removes potion, updates potion count.
 
-
+<br/><br/>
 
 
 ## Changes to FrmLevel:
@@ -47,20 +47,20 @@
 - The 'Fight(Enemy enemy)' function was changed to pass the inventory that was initalized in 'FrmLevel()' to FrmBattle.
 - The 'FrmLevel_KeyDown(object sender, KeyEventArgs e)' function was changed to add a keybind to open the inventory; The 'I' key opens the inventory 
 
-
+<br/><br/>
 
 
 ## Changes to Program.cs:
 - Commented out the 'Application.EnableVisualStyles();' line to allow for more customization of the components in the windows forms. i.e letting the progressBars change colors for the inventory stats.
 - Created the inventory at the highest level, to let it be accessed in any windows form we like
 
-
+<br/><br/>
 
 
 ## Changes to Player.cs
 - Added the Img field to that the player object can have a window
 
-
+<br/><br/>
 
 
 ## Added Potion.cs
@@ -71,7 +71,7 @@
 ### Functions Added:
 - The 'Potion(string name, int healingPower, string description)' function was added to set the field values of the potion when it is created.
 
-
+<br/><br/>
 
 
 ## Added Weapon.cs
