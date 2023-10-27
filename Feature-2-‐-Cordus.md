@@ -33,6 +33,7 @@
 - The 'Setup(FrmInventory inv)' function was changed to intialize our inventory for FrmBattle, and displays the number of remaning potions upon setting up the FrmBattle.
 ### Functions Added:
 - The 'btnUsePotion_Click(object object, EventArgs e)' was added to handle when the player clicks the 'Use Potion' button; uses a potion: i.e. heals player, removes potion, updates potion count.
+- The 'updatePotions(int i)' function was added as a helper function for 'btnUsePotion_Click()' to heal player, remove, potion, and update potion count and healthbars
 
 <br/><br/>
 
