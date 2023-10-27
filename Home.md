@@ -34,15 +34,9 @@
 ### Feature Set 1
 ### Feature Set 2
 
-t
-t
-t
-t
-t
-t
-t
-t
-t
-t
-t
-t
+- t
+- t
+- t
+- t
+- t
+- t
