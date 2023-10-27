@@ -19,6 +19,9 @@
 - The 'closeInv(object sender, EventArgs e)' function is used by the 'Close Invetory' button to close the inventory; also handles if the player presses the 'X' on the form.
 - There is a button to use each potion in the inventory; there is a function that corresponds to each button that handles removing the potion using the 'removePotion' function.
 
+
+
+
 ## Changes to FrmBattle:
 ### Notes:
 - A new button was added to use the potions
@@ -30,7 +33,10 @@
 - The 'Setup(FrmInventory inv)' function was changed to intialize our inventory for FrmBattle, and displays the number of remaning potions upon setting up the FrmBattle.
 ### Functions Added:
 - The 'btnUsePotion_Click(object object, EventArgs e)' was added to handle when the player clicks the 'Use Potion' button; uses a potion: i.e. heals player, removes potion, updates potion count.
- 
+
+
+
+
 ## Changes to FrmLevel:
 ### Fields added:
 - The 'Potion potion' field was added to store the object of a potion that is created
@@ -41,12 +47,21 @@
 - The 'Fight(Enemy enemy)' function was changed to pass the inventory that was initalized in 'FrmLevel()' to FrmBattle.
 - The 'FrmLevel_KeyDown(object sender, KeyEventArgs e)' function was changed to add a keybind to open the inventory; The 'I' key opens the inventory 
 
+
+
+
 ## Changes to Program.cs:
 - Commented out the 'Application.EnableVisualStyles();' line to allow for more customization of the components in the windows forms. i.e letting the progressBars change colors for the inventory stats.
 - Created the inventory at the highest level, to let it be accessed in any windows form we like
 
+
+
+
 ## Changes to Player.cs
 - Added the Img field to that the player object can have a window
+
+
+
 
 ## Added Potion.cs
 ### Fields Added:
@@ -55,6 +70,9 @@
 - The 'Description' field was added to provide a description of the potion
 ### Functions Added:
 - The 'Potion(string name, int healingPower, string description)' function was added to set the field values of the potion when it is created.
+
+
+
 
 ## Added Weapon.cs
 ### Fields Added:
