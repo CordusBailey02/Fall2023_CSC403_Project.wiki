@@ -36,21 +36,21 @@
     - Create a function to display the players stats(pic, health, damage, etc.) in the inventory
     - Remove one instance of the used potion from the player after its used in the battle form or inventory
 
+<br></br>
+
 ## Casey - Feature Sets
 ### Feature Set 1 <a name="caseyFS1"></a>
 ### Feature Set 2 <a name="caseyFS2"></a>
+
+<br></br>
 
 ## Alex - Feature Sets
 ### Feature Set 1 <a name="alexFS1"></a>
 ### Feature Set 2 <a name="alexFS2"></a>
 
+<br></br>
+
 ## Bre'Nae - Feature Sets
 ### Feature Set 1 <a name="bre'naeFS1"></a>
 ### Feature Set 2 <a name="bre'naeFS2"></a>
 
-- t
-- t
-- t
-- t
-- t
-- t
