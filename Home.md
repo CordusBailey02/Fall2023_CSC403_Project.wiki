@@ -21,7 +21,7 @@
 ## Cordus - Feature Sets
 ### Feature Set 1 <a name="cordusFS1"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-1-%E2%80%90-Cordus)
-- 'As a user, I can decide between fleeing, dodging, use item, and normal & strong attacks'
+- User Story: 'As a user, I can decide between fleeing, dodging, use item, and normal & strong attacks'
     - Re-skin 'Attack' button as 'Light' attack
     - Create new buttons for different attack options
     - Create a method to close the battle form once the user selects flee
@@ -30,7 +30,7 @@
     - Apply a multiply value to the damage done to the enemy when strong attack is successful
 ### Feature Set 2 <a name="cordusFS2"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-2-%E2%80%90-Cordus)
-- As a user, I have a backpack/inventory to store my different items(weapons, potions, etc.)
+- User Story: 'As a user, I have a backpack/inventory to store my different items(weapons, potions, etc.)'
     - Create a window form to view the inventory
     - Add a button/icon to map to open inventory
     - Create a section for the weapons, potions, etc. in the inventory
