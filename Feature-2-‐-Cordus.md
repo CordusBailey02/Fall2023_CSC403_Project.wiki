@@ -18,6 +18,7 @@
 - The 'removePotion(Potion potion)' function handles removing the potion from myPotions[] and removes the image in that potion slot.
 - The 'closeInv(object sender, EventArgs e)' function is used by the 'Close Invetory' button to close the inventory; also handles if the player presses the 'X' on the form.
 - There is a button to use each potion in the inventory; there is a function that corresponds to each button that handles removing the potion using the 'removePotion' function.
+- The multiple button functions use the 'generalPotionUpdate(int i)' function to handle updating the player health and potion represented in the inventory.
 
 <br/><br/>
 
