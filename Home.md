@@ -2,7 +2,7 @@
 - [Sprint 1](#Sprint-1---Feature-Sets)
     - [Cordus - Features](#Cordus---Feature-Sets)
         - [Feature Set 1](#cordusFS1)
-        - [Feature Set 2](#cordsuFS2)
+        - [Feature Set 2](#cordusFS2)
 
     - [Casey - Features](#Casey---Feature-Sets)
         - [Feature Set 1](#caseyFS1)
