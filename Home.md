@@ -41,24 +41,24 @@
 <br></br>
 
 ## Casey - Feature Sets
-[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-1-%E2%80%90-Casey)
 ### Feature Set 1 <a name="caseyFS1"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-1-%E2%80%90-Casey)
 ### Feature Set 2 <a name="caseyFS2"></a>
+[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-2-%E2%80%90-Casey)
 
 <br></br>
 
 ## Alex - Feature Sets
-[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-1-%E2%80%90-Alex)
 ### Feature Set 1 <a name="alexFS1"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-1-%E2%80%90-Alex)
 ### Feature Set 2 <a name="alexFS2"></a>
+[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-2-%E2%80%90-Alex)
 
 <br></br>
 
 ## Bre'Nae - Feature Sets
-[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-1-%E2%80%90-Bre'Nae)
 ### Feature Set 1 <a name="bre'naeFS1"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-1-%E2%80%90-Bre'Nae)
 ### Feature Set 2 <a name="bre'naeFS2"></a>
+[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-2-%E2%80%90-Bre'Nae)
 
