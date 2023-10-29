@@ -43,8 +43,9 @@
 ## Casey - Feature Sets
 ### Feature Set 1 <a name="caseyFS1"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-1-%E2%80%90-Casey)
-### Feature Set 2 <a name="caseyFS2"></a>
-[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-2-%E2%80%90-Casey)
+- 'As a user, I can choose different difficulties at the start'
+    - Create a menu with buttons that appears before starting the game that show different difficulties (easy,medium,hard)
+    - Alter player and enemy health and damage based on button pressed
 
 <br></br>
 
