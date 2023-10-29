@@ -6,7 +6,6 @@
 
     - [Casey - Features](#Casey---Feature-Sets)
         - [Feature Set 1](#caseyFS1)
-        - [Feature Set 2](#caseyFS2)
 
     - [Alex - Features](#Alex---Feature-Sets)
         - [Feature Set 1](#alexFS1)
