@@ -13,7 +13,6 @@
 
     - [Bre'Nae - Features](#Bre'Nae---Feature-Sets)
         - [Feature Set 1](#bre'naeFS1)
-        - [Feature Set 2](#bre'naeFS2)
 
 
 # Sprint 1 - Feature Sets
@@ -73,6 +72,4 @@
 ## Bre'Nae - Feature Sets
 ### Feature Set 1 <a name="bre'naeFS1"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-1-%E2%80%90-Bre'Nae)
-### Feature Set 2 <a name="bre'naeFS2"></a>
-[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-2-%E2%80%90-Bre'Nae)
 
