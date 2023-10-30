@@ -11,7 +11,7 @@
         - [Feature Set 1](#alexFS1)
         - [Feature Set 2](#alexFS2)
 
-    - [Bre'Nae - Features](#Bre'Nae---Feature-Sets)
+    - [Bre'Nae - Features](#BreNae---Feature-Sets)
         - [Feature Set 1](#bre'naeFS1)
 
 
@@ -69,7 +69,7 @@
 
 <br></br>
 
-## Bre'Nae - Feature Sets
+## BreNae - Feature Sets
 ### Feature Set 1 <a name="bre'naeFS1"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-1-%E2%80%90-Bre'Nae)
 - 'As a user, I can choose different characters to play as'
