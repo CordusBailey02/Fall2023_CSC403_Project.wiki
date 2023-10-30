@@ -10,7 +10,6 @@
 ### Features Added By Casey
 - Sprint 1
     - [Feature Set 1](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-1-%E2%80%90-Casey)
-    - [Feature Set 2](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-2-%E2%80%90-Casey)
 
 ### Features Added By Alex
 - Sprint 1
