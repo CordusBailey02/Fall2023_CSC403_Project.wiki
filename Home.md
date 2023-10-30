@@ -51,15 +51,22 @@
 ## Alex - Feature Sets
 ### Feature Set 1 <a name="alexFS1"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-1-%E2%80%90-Alex)
-* 'As a user, I see myself or an enemy disappear when our health reaches zero.'            
+* 'As a user, I see a screen pop up with buttons to restart the level or quit game when my health reaches zero.'            
   * Create a method to link health reaching zero to instances of objects being deleted.
   * Create a window to allow the player to restart the game if he/she dies.
   * Create buttons in the death window that are labeled quit game or restart.
   * Link the restart and quit game buttons to a method that restarts the game or exits the game.
   * Review and check-in
-  * Document spawn changes
+  * Document
 ### Feature Set 2 <a name="alexFS2"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-2-%E2%80%90-Alex)
+* 'As a user, I can press the ESC key to exit the game when I please.'
+  * Edit the FrmLevel_KeyDown method to allow for an ESC key case
+  * Skin a button that says exit game.
+  * Link the button to a method that closes the window.
+  * Place the button at a top corner in the GUI.
+  * Review and check-in
+  * Document
 
 <br></br>
 
