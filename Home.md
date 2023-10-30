@@ -51,6 +51,13 @@
 ## Alex - Feature Sets
 ### Feature Set 1 <a name="alexFS1"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-1-%E2%80%90-Alex)
+* 'As a user, I see myself or an enemy disappear when our health reaches zero.'            
+  * Create a method to link health reaching zero to instances of objects being deleted.
+  * Create a window to allow the player to restart the game if he/she dies.
+  * Create buttons in the death window that are labeled quit game or restart.
+  * Link the restart and quit game buttons to a method that restarts the game or exits the game.
+  * Review and check-in
+  * Document spawn changes
 ### Feature Set 2 <a name="alexFS2"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Feature-2-%E2%80%90-Alex)
 
