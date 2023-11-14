@@ -128,10 +128,10 @@
 
 ## BreNae - Feature Sets <a name="2BreNae - Feature Sets"></a>
 ### Feature Set 1 <a name="2bre'naeFS1"></a>
-[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/2Feature-1-%E2%80%90-Bre'Nae)
+[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Sprint2-Feature-1-%E2%80%90-Bre'Nae)
 
 ### Feature Set 2 <a name="2bre'naeFS2"></a>
-[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/2Feature-2-%E2%80%90-Bre'Nae)
+[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Sprint2-Feature-2-%E2%80%90-Bre'Nae)
 
 
 
