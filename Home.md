@@ -92,7 +92,11 @@
     - Create a menu where the pictures are Labeled
     - Create buttons that correspond to that picture
 
+
+
 <br></br>
+
+
 
 # Sprint 2 - Feature Sets
 ## Cordus - Feature Sets <a name="2Cordus - Feature Sets"></a>
@@ -101,4 +105,33 @@
 
 ### Feature Set 2 <a name="2cordusFS2"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Sprint2-Feature-2-%E2%80%90-Cordus)
+
+<br></br>
+
+
+## Casey - Feature Sets <a name="2Casey - Feature Sets"></a>
+### Feature Set 1 <a name="2caseyFS1"></a>
+[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Sprint2-Feature-1-%E2%80%90-Casey)
+
+<br></br>
+
+
+## Alex - Feature Sets <a name="2Alex - Feature Sets"></a>
+### Feature Set 1 <a name="2alexFS1"></a>
+[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Sprint2-Feature-1-%E2%80%90-Alex)
+
+### Feature Set 2 <a name="2alexFS2"></a>
+[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Sprint2-Feature-2-%E2%80%90-Alex)
+
+<br></br>
+
+
+## BreNae - Feature Sets <a name="2BreNae - Feature Sets"></a>
+### Feature Set 1 <a name="2bre'naeFS1"></a>
+[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/2Feature-1-%E2%80%90-Bre'Nae)
+
+### Feature Set 2 <a name="2bre'naeFS2"></a>
+[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/2Feature-2-%E2%80%90-Bre'Nae)
+
+
 
