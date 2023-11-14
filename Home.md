@@ -14,6 +14,21 @@
     - [Bre'Nae - Features](#BreNae---Feature-Sets)
         - [Feature Set 1](#bre'naeFS1)
 
+- [Sprint 2](#Sprint-2---Feature-Sets)
+    - [Cordus - Features](#2Cordus---Feature-Sets)
+        - [Feature Set 1](#2cordusFS1)
+        - [Feature Set 2](#2cordusFS2)
+
+    - [Casey - Features](#2Casey---Feature-Sets)
+        - [Feature Set 1](#2caseyFS1)
+
+    - [Alex - Features](#2Alex---Feature-Sets)
+        - [Feature Set 1](#2alexFS1)
+        - [Feature Set 2](#2alexFS2)
+
+    - [Bre'Nae - Features](#2BreNae---Feature-Sets)
+        - [Feature Set 1](#2bre'naeFS1)
+
 
 # Sprint 1 - Feature Sets
 ## Cordus - Feature Sets
@@ -76,4 +91,14 @@
     - Upload different pictures 
     - Create a menu where the pictures are Labeled
     - Create buttons that correspond to that picture
+
+<br></br>
+
+# Sprint 2 - Feature Sets
+## Cordus - Feature Sets <a name="2Cordus - Feature Sets"></a>
+### Feature Set 1 <a name="2cordusFS1"></a>
+[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Sprint2-Feature-1-%E2%80%90-Cordus)
+
+### Feature Set 2 <a name="2cordusFS2"></a>
+[Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Sprint2-Feature-2-%E2%80%90-Cordus)
 
