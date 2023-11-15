@@ -29,22 +29,22 @@ A 'Save Game' button was added to give the user the option to save the current s
 
 ## Adjustments to Other Files
 ### FrmLevel.cs Modifications
-An object was created for the Death Screen form on line 24.
+An object was created for the Pause menu form on line 24.
 
 In the FrmLevel_KeyDown() method, a new instance of FrmPause() is initialized and shown if the user presses the 'P' key.
 
 ### FrmLvlEasy.cs Modifications
-An object was created for the Death Screen form on line 34.
+An object was created for the Pause menu form on line 34.
 
 In the FrmLvlEasy_KeyDown() method, a new instance of FrmPause() is initialized and shown if the user presses the 'P' key.
 
 ### FrmLvlHard.cs Modifications
-An object was created for the Death Screen form on line 35.
+An object was created for the Pause menu form on line 35.
 
 In the FrmLvlHard_KeyDown() method, a new instance of FrmPause() is initialized and shown if the user presses the 'P' key.
 
 ### FrmLvlNormal.cs Modifications
-An object was created for the Death Screen form on line 35.
+An object was created for the Pause menu form on line 35.
 
 In the FrmLvlNormal_KeyDown() method, a new instance of FrmPause() is initialized and shown if the user presses the 'P' key. 
 
