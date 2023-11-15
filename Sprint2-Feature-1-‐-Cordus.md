@@ -2,4 +2,6 @@
 
 ## Added FrmLvlEasy
 
+## Added FrmLvlNormal
+
 ## Added FrmLvlHard
