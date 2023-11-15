@@ -3,14 +3,6 @@
 ## Added FrmLvlEasy
 - Note: Majority of the code is the same as the original FrmLvl.cs
 ### Created arrays & variables to track objects
-    - Made an array named 'roomPotions' to track potion obstacles
-    - Made an array named 'roomPotionsP' to map colliders to pictureboxes
-    - Made an int called 'collPotionIndex' to get the potion we want to interact with
-
-    - Made an array named 'roomWeapons' to track weapon obstacles
-    - Made an array named 'roomWeaponsP' to map colliders to pictureboxes
-    - Made an int called 'collWeaponIndex' to get the weapon we want to interact with
-
     - Made an array named 'enemies' to track enemy obstacles
     - Made an array named 'enemiesP' to map colliders to pictureboxes
     - Made an int called 'collEnemyIndex' to get the enemy we want to interact with
