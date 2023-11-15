@@ -119,9 +119,23 @@
 ## Alex - Feature Sets <a name="2Alex - Feature Sets"></a>
 ### Feature Set 1 <a name="2alexFS1"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Sprint2-Feature-1-%E2%80%90-Alex)
+- 'As a user, I can press the 'p' key to raise a pause menu with buttons that are labeled restart level, exit game, and save game.'            
+  - Create a new form called frmPause.
+  - Add buttons for 'restart level', 'exit game', and 'save game'.
+  - Link the buttons to event handler methods that restart the entire game, close the game, or save the game state.
+  - Adjust methods to read and write to save file.
+  - Add method to load save from the save file upon startup.
+  - Review and check-in
+  - Document
 
 ### Feature Set 2 <a name="2alexFS2"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Sprint2-Feature-2-%E2%80%90-Alex)
+- 'As a user, I see myself or enemies disappear when health reaches zero and enemies are replaced with a death skin.'            
+  - Adjust methods in frmLevel or frmBattle to allow for despawning.
+  - Add method in battlecharacter to delete objects.
+  - Add skins that show dead enemies.
+  - Review and check-in
+  - Document
 
 <br></br>
 
