@@ -1,6 +1,6 @@
 As a user I have a multitude of enemies to fight throughout the levels
 
-#Resources additions
+### Resources additions
 
 Cowboy.png
 Eyeball.png
@@ -26,6 +26,6 @@ FortnitePumpkin.png
 FortniteSkullTrooper.png
 Door.png
 
-#Misc changes
+### Misc changes
 Added Door.png to all room exits in FrmLevelEasy, FrmLevelNormal, and FrmLevelHard
 Added new enemy PNGs to all existing enemies as well as filled each room of each difficulty out with enemies
