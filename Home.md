@@ -102,9 +102,22 @@
 ## Cordus - Feature Sets <a name="2Cordus - Feature Sets"></a>
 ### Feature Set 1 <a name="2cordusFS1"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Sprint2-Feature-1-%E2%80%90-Cordus)
+- 'As a user, I can navigate to different rooms throughout the map based on the difficulty chosen'
+    - Create a windows form to contain the map for the easy, normal, and hard difficulty
+    - Create a function to set the starting point of the world map in the top left room of the windows form
+    - Create panes in the windows form for each room in the map
+    - Create obstacles in each of the rooms
+    - Create a function to control the ViewPoint of the world map based on player location
+    - Create a function to display a mini map in the corner that tracks the players location and shows the rooms
 
 ### Feature Set 2 <a name="2cordusFS2"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Sprint2-Feature-2-%E2%80%90-Cordus)
+- 'As a user, I can find different healing potions, normal weapons, weapons with special powers, etc. throughout the different rooms in a map'
+    - Create an attribute for the weapons to have different powers
+    - Create subset classes of Potion, i.e. LesserPotion, NormalPotion, and GreaterPotion
+    - Create a function to pick items up in the map and put them in the inventory
+    - Create a function to drop items from the inventory
+    - Create functions to handle the attacks of weapons with different powers
 
 <br></br>
 
