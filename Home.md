@@ -125,6 +125,10 @@
 ## Casey - Feature Sets <a name="2Casey - Feature Sets"></a>
 ### Feature Set 1 <a name="2caseyFS1"></a>
 [Link To Page](https://github.com/CordusBailey02/Fall2023_CSC403_Project/wiki/Sprint2-Feature-1-%E2%80%90-Casey)
+- 'As a user, I have a multitude of different enemies I can fight'
+    - Add more enemies into the resources
+    - Write a function to pick which enemies spawn on the level
+    - Write a function to prevent duplicate enemies in the same room
 
 <br></br>
 
